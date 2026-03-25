@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عيد الأم | لماما شيماء</title>
+  <link rel="stylesheet" href="ctyle.css">
+</head>
+<body>
+  <div class="scene">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <main class="layout">
+      <section class="hero-panel">
+        <div class="hero-copy">
+          <p class="eyebrow">عيد الأم 2026</p>
+          <h1>كل سنة وأنتِ أحلى ماما في الكوكب يا شيماء</h1>
+          <p class="lead">
+            الصفحة دي معمولة مخصوص علشان أقولك إنك مش بس ماما،
+            لأ.. أنتِ الإدارة العليا للبيت، ومصدر الضحك، والراحة، والحنية كلها.
+          </p>
+
+          <div class="actions">
+            <div class="button-row">
+              <button id="changeMessage" class="cta">طلعي رسالة تانية</button>
+              <button id="toggleMusic" class="secondary-btn">تشغيل الأغنية</button>
+            </div>
+            <p id="liveMessage" class="live-message"></p>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-card">
+              <span class="stat-label">النجمة الأساسية</span>
+              <strong>ماما شيماء</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">الحدث الرسمي</span>
+              <strong>عيد الأم</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="visual-panel" aria-hidden="true">
+          <div class="heart-frame">
+            <div class="heart-art">
+              <div class="main-heart">
+                <div class="heart-core heart-front"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-note">
+            <span class="note-label">معلومة أكيدة</span>
+            <p>من غيرك البيت بيقلب وضع الطوارئ فورًا.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="message-grid">
+        <article class="message-panel featured-panel">
+          <p class="section-title">كلمتين على السريع</p>
+          <p id="mainMessage">
+            يا ماما شيماء، شكرًا على كل مرة لحقتيني فيها قبل حتى ما أقول إني تعبان،
+            وعلى كل مرة حولتي اليوم العادي ليوم أحلى. بصراحة كده، أنتِ مكسب كبير جدًا
+            والبيت من غيرك ملوش نفس ولا طعم.
+          </p>
+        </article>
+
+        <article class="side-panel">
+          <p class="section-title">حقائق لا تقبل النقاش</p>
+          <ul class="promise-list">
+            <li>أنتِ السبب في إن البيت يفضل بيت فعلًا.</li>
+            <li>ضحكتك كفاية تعدل اليوم كله.</li>
+            <li>أي أكلة منك تكسب أي مطعم بسهولة.</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <audio id="bgMusic" preload="auto" loop>
+    <source src="song.mp3.wav" type="audio/wav">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
